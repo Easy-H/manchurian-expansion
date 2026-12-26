@@ -15,3 +15,9 @@
 - [`sources/`](sources/README.md): 출처별로 나눈 자료와 사건별 색인(사건, 지배 형태, 사료, 연구 문헌)
   - `primary/`: 1차 사료(『삼국사기』, 광개토왕릉비, 조선왕조실록, 청 쪽 사료 등)
   - `literature/`: 연구 문헌(연구사 대조, 원문 확인, 서지)
+
+## 웹에서 보기
+
+- 문서 사이트: https://easy-h.github.io/manchurian-expansion/ (MkDocs Material, `main`에 push하면 GitHub Actions가 다시 만든다)
+- 로컬 미리보기: `pip install 'mkdocs>=1.6,<2' 'mkdocs-material>=9.7,<10'` 뒤 `scripts/build-site.sh serve`
+- 문서를 추가하면 `mkdocs.yml`의 `nav`에도 넣는다.
