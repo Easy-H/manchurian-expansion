@@ -12,5 +12,6 @@
 
 ## 자료
 
-- `sources/goguryeo/`: [고구려 사례의 사료와 연구사](sources/goguryeo/README.md). 지배 형태별(직접 통치, 복속 시도, 지배 상실)로 나눈 사료, 연구사 대조, 원문 확인과 [참고 문헌](sources/goguryeo/참고-문헌.md)
-- `sources/later-jin-qing/`: [후금과 청 사료](sources/later-jin-qing/후금과-청은-왜-한반도를-병합하지-않았나-사료.md), [연구 자료](sources/later-jin-qing/후금과-청은-왜-한반도를-병합하지-않았나-연구-자료.md)
+- [`sources/`](sources/README.md): 출처별로 나눈 자료와 사건별 색인(사건, 지배 형태, 사료, 연구 문헌)
+  - `primary/`: 1차 사료(『삼국사기』, 광개토왕릉비, 조선왕조실록, 청 쪽 사료 등)
+  - `literature/`: 연구 문헌(연구사 대조, 원문 확인, 서지)
