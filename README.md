@@ -18,6 +18,6 @@
 
 ## 웹에서 보기
 
-- 문서 사이트: https://easy-h.github.io/manchurian-expansion/ (MkDocs Material, `main`에 push하면 GitHub Actions가 다시 만든다)
-- 로컬 미리보기: `pip install 'mkdocs>=1.6,<2' 'mkdocs-material>=9.7,<10'` 뒤 `scripts/build-site.sh serve`
-- 문서를 추가하면 `mkdocs.yml`의 `nav`에도 넣는다.
+- 문서 사이트: https://easy-h.github.io/manchurian-expansion/
+- `main`에 push하면 [research-site](https://github.com/Easy-H/research-site)가 사이트를 다시 만든다. 목차는 폴더 구조와 문서 제목(H1)으로 자동으로 만들어진다.
+- 각 페이지 아래의 「이 문서에 지적하기」로 보낸 내용은 이 저장소의 이슈로 등록된다.
