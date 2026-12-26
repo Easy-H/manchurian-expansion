@@ -14,3 +14,5 @@ concurrency:
 jobs:
   site:
     uses: Easy-H/research-site/.github/workflows/build.yml@main
+    with:
+      feedback_endpoint: https://research-site-relay.revulet.workers.dev
