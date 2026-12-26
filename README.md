@@ -20,4 +20,4 @@
 
 - 문서 사이트: https://easy-h.github.io/manchurian-expansion/
 - `main`에 push하면 [research-site](https://github.com/Easy-H/research-site)가 사이트를 다시 만든다. 목차는 폴더 구조와 문서 제목(H1)으로 자동으로 만들어진다.
-- 각 페이지 오른쪽 아래의 「!」 버튼으로 보낸 지적은 이 저장소의 이슈로 등록되고, 같은 버튼에서 그 문서에 들어온 지적을 볼 수 있다.
+- 각 페이지 오른쪽 아래의 「!」 버튼으로 보낸 제안은 이 저장소의 이슈로 등록되고, 같은 버튼에서 그 문서에 들어온 제안을 볼 수 있다.
