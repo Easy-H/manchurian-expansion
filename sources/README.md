@@ -37,6 +37,7 @@
 | 정묘호란 강화(강화도 회맹) | 1627 | [조선왕조실록](primary/조선왕조실록.md), [청 사료](primary/청-사료.md), [청태종실록](primary/청태종실록.md) | [송미령 2008](literature/송미령-2008.md), [Suzuki 2014](literature/suzuki-2014.md) |
 | 병자호란 강화 칙서, 삼전도 항복 | 1637 | [조선왕조실록](primary/조선왕조실록.md), [청태종실록](primary/청태종실록.md) | |
 | 조선과의 전쟁 논의 | 1631\~1633 | [청 사료](primary/청-사료.md), [청태종실록](primary/청태종실록.md) | [송미령 2008](literature/송미령-2008.md) |
+| 청과 조선의 인구 비교 | 1634\~1648 | [청실록의 몽골 기사](primary/청실록-몽골.md) | [조선 인구 추정](literature/조선-인구-추정.md), [Elliott 외 2016](literature/elliott-2016.md) |
 | 삼전도비 건립 | 1639 | [삼전도비](primary/삼전도비.md) | |
 | 청의 입관과 북경 점령, 남명에 대한 요구 | 1644 | [조선왕조실록](primary/조선왕조실록.md), [청 사료](primary/청-사료.md) | [박민수 2017](literature/박민수-2017.md), [Elliott 외 2016](literature/elliott-2016.md) |
 | 입관 전의 대명 전략과 강화 제안 | 1627\~1643 | [청 사료](primary/청-사료.md) | [박민수 2018](literature/박민수-2018.md) |
